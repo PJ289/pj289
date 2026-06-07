@@ -3,12 +3,12 @@
 <!-- Typing animation -->
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+PJ289+%F0%9F%91%8B;Building+tools+for+everyday+life;Automation+%26+practical+comfort;From+Barcelona%2C+Spain" alt="Typing animation" />
 
-<br/><br/>
+<br/>
 
 <sub><em>Time is the one thing we never get back.<br/>
 I build small tools that make everyday tasks a little easier.</em></sub>
 
-<br/><br/>
+<br/>
 
 [![Email](https://img.shields.io/badge/Email-dev@orvexys.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev@orvexys.com)
 [![Location](https://img.shields.io/badge/Barcelona-Spain-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Barcelona)
